@@ -1,1 +1,1 @@
-hellow world
+Hello world! If you have any experience with JavaScript or Python, Luau may be your next language.
