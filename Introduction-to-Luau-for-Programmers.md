@@ -21,7 +21,7 @@ a multi-line
 comment! ]]
 ```
 
-The main difference being how to begin and end the comments. Note how while the beginning of a multi-line Luau comment goes `--[[ the ending only uses two closing brackets ]]`
+The main difference being how to begin and end the comments. Note how while the beginning of a multi-line Luau comment goes `--[[` the ending only uses two closing brackets `]]`
 
 I also included how to log/print to the console. JavaScript uses `console.log()` while Luau uses `print()`. Both function exactly the same and can display integers, strings, arrays and more to the output. (Python is most similar to Luau with its `print()` syntax being identical)
 
